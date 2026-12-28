@@ -13,6 +13,7 @@ Ali Radwan Farouk Ahmad	20231110	12	Black & White, Flip, Crop, Resize, Sunlight
 Yousef Hassan Abdelgawad	20231209	11	Invert, Rotate, Frame, Blur, Infrared
 Abdallah Tarek Eid	20220482	12	Grayscale, Merge, Darken/Lighten, Purple
 Collaborative Effort	--	--	Detect Image Edges
+
 🛠️ Features & Filters
 The application supports the following image manipulations:
 
@@ -31,6 +32,7 @@ Blur Image: Applies a smoothing effect to reduce detail.
 Sunlight Filter: Adds a warm, sunny tint to the image.
 Purple Filter: Applies a purple color cast.
 Infrared Filter: Simulates infrared photography visuals.
+
 🚀 How to Run
 Prerequisites
 A C++ Compiler (GCC, Clang, or MSVC).
